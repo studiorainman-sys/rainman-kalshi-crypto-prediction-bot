@@ -1,6 +1,6 @@
 # rainman-kalshi-crypto-prediction-bot
 Rainman is a crypto prediction contract trading bot on kalshi markets. Works very well.
-# RainMan v1.15 — Kalshi 15-Minute Crypto Trading Bot
+# RainMan v1.16 — Kalshi 15-Minute Crypto Trading Bot
 
 **RainMan** is an automated and manual trading bot for Kalshi 15-minute crypto event contracts—including Bitcoin (`KXBTC15M`), Ethereum, Solana, Dogecoin, and XRP. It runs on Windows with an interactive desktop dashboard, real-time Coinbase price feeds, and a hands-free voice assistant.
 
